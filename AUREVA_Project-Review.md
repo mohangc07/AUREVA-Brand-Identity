@@ -79,7 +79,7 @@ Stationery, social and web all reuse the same few moves: the Form, the formula l
 | EPS | ✅ Generated (cairo, EPSF-3.0). Open in Illustrator to confirm before sending to a printer. |
 | PDF | ✅ Vector, fonts embedded |
 | **CMYK PDFs** | ⚠️ **Not produced.** My tools export RGB PDFs. CMYK values are provided as *starting values* only. **Fix:** in Illustrator or InDesign, convert using your printer's profile (FOGRA39 or GRACoL), or ask the printer to do it, then sign off a hard proof. Specify Pantone from a physical swatch book. |
-| **Figma files** | ⚠️ **Not produced.** I can't create .fig files. **Fix:** drag any SVG into Figma. Logos import as vector paths, and labels and templates import with editable text (install Newsreader and Instrument Sans first, from the fonts folder). |
+| **Figma files** | ✅ **Produced.** An editable Figma file with colour variables, text styles, logo and icon components, packaging and marketing pages: [AUREVA Brand Identity](https://www.figma.com/design/Oqtpe0UFxe9fMeHlnENEur). See `10-Figma/README.md`. A `.fig` backup has to be saved from Figma by the owner (File → Save local copy). |
 | Bleed and safe areas | ✅ 3 mm bleed and crop marks on all print items. Keep text ≥3 mm inside the trim. |
 | Image resolution | ✅ Print previews at 300–600 dpi. Social at native 1080 px. |
 
