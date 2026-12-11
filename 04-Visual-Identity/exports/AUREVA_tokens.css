@@ -1,0 +1,11 @@
+:root{
+  --aureva-meniscus: #2F4B43;
+  --aureva-chalk: #F3F1EB;
+  --aureva-ink: #24282A;
+  --aureva-celadon: #D6DFD6;
+  --aureva-oxide: #A4543A;
+  --aureva-stone: #666B64;
+  --aureva-font-display: 'Newsreader', Georgia, serif;
+  --aureva-font-text: 'Newsreader', Georgia, serif;
+  --aureva-font-sans: 'Instrument Sans', system-ui, sans-serif;
+}

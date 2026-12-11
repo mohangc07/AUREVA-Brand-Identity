@@ -1,0 +1,98 @@
+{
+  "meniscus": {
+    "name": "Meniscus Green",
+    "hex": "#2F4B43",
+    "rgb": [
+      47,
+      75,
+      67
+    ],
+    "cmyk_start_value": [
+      37,
+      0,
+      11,
+      71
+    ],
+    "role": "Primary \u00b7 signature"
+  },
+  "chalk": {
+    "name": "Chalk",
+    "hex": "#F3F1EB",
+    "rgb": [
+      243,
+      241,
+      235
+    ],
+    "cmyk_start_value": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "role": "Primary \u00b7 base"
+  },
+  "ink": {
+    "name": "Ink",
+    "hex": "#24282A",
+    "rgb": [
+      36,
+      40,
+      42
+    ],
+    "cmyk_start_value": [
+      14,
+      5,
+      0,
+      84
+    ],
+    "role": "Primary \u00b7 text & wordmark"
+  },
+  "celadon": {
+    "name": "Celadon",
+    "hex": "#D6DFD6",
+    "rgb": [
+      214,
+      223,
+      214
+    ],
+    "cmyk_start_value": [
+      4,
+      0,
+      4,
+      13
+    ],
+    "role": "Secondary \u00b7 tint"
+  },
+  "oxide": {
+    "name": "Oxide",
+    "hex": "#A4543A",
+    "rgb": [
+      164,
+      84,
+      58
+    ],
+    "cmyk_start_value": [
+      0,
+      49,
+      65,
+      36
+    ],
+    "role": "Accent \u00b7 actives & measure only"
+  },
+  "stone": {
+    "name": "Stone",
+    "hex": "#666B64",
+    "rgb": [
+      102,
+      107,
+      100
+    ],
+    "cmyk_start_value": [
+      5,
+      0,
+      7,
+      58
+    ],
+    "role": "Secondary \u00b7 captions & rules"
+  }
+}
